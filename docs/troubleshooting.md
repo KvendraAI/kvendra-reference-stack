@@ -123,7 +123,7 @@ If this works but your CLI doesn't, check the CLI config — it might be
 pointing at `127.0.0.1:7777` (works) vs `http://localhost:7777/mcp` (the
 MCP endpoint, the `/mcp` suffix matters).
 
-For Claude Code (recommended orchestrator — see PAT-KVD-4AF89B), register
+For Claude Code, register
 the platform as an MCP server with the bearer token from `data/auth.token`:
 
 ```bash
@@ -189,5 +189,5 @@ GitHub Issues on
 Bugs in **kvendra-platform** itself go to
 [`KvendraAI/kvendra-platform`](https://github.com/KvendraAI/kvendra-platform/issues).
 
-Bugs in the **community skills** go to
+Bugs in the **skills** go to
 [`KvendraAI/kvendra-skills`](https://github.com/KvendraAI/kvendra-skills/issues).

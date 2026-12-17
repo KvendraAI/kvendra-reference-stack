@@ -138,9 +138,8 @@ both produce 1024-dim vectors. Vectors already stored in the DB were
 produced by the old model and are not comparable with the new ones, so
 search results become incoherent until the corpus is re-embedded.
 Re-embed your existing entities after switching (or start from an
-empty KB). M2 of `ROAD-KVD-PLATFORM-2EC0AE` will deliver a
-`kvendra reindex` command; until then, switching on a populated DB is a
-caveat to plan for. This is a property of embeddings, not a Kvendra
+empty KB). There is no reindex command yet, so plan a switch before
+the knowledge base fills up. This is a property of embeddings, not a Kvendra
 limitation.
 
 ### Older `.env` files
@@ -151,14 +150,12 @@ lines to the local Ollama defaults (marked with
 `# set by up.sh (kvendra cloud embeddings retired)`) and reminds you to
 re-embed.
 
-The mock provider and the bedrock provider live elsewhere — see
-`kvendra-platform/src/embeddings/` and `ADR-KVD-1823F7` for the Open
-Core boundary.
+The mock provider lives in `kvendra-platform/src/embeddings/`. Managed
+embeddings are part of hosted Kvendra, not of the open stack.
 
 ## Skill variants for non-Claude-Code IDEs
 
 Skill variants for non-Claude-Code IDEs live in
 [`KvendraAI/kvendra-skills`](https://github.com/KvendraAI/kvendra-skills)
-(Apache-2.0). They're community-maintained and lag behind the canonical
-set that ships with Claude Code (see PAT-KVD-4AF89B for the rationale
-behind Claude Code as the universal orchestrator).
+(MIT). Claude Code gets the full set first; variants for other MCP
+clients can lag behind.
