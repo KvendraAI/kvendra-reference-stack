@@ -23,6 +23,8 @@
 
 <hr>
 
+> **Status:** this stack runs `kvendra-platform` `0.1.0-alpha.2`, which is maintained for security fixes only; active development happens in [hosted Kvendra](https://kvendra.com).
+
 kvendra-reference-stack runs [kvendra-platform](https://github.com/KvendraAI/kvendra-platform) — the open, single-tenant Kvendra knowledge base engine — with everything it needs on one machine: PostgreSQL with pgvector, a local Ollama for embeddings, and a backup sidecar. No account and no API key needed. Your coding agent connects to it over MCP.
 
 > **Working as a team?** [Hosted Kvendra](https://kvendra.com) is the multi-tenant version: workspaces with their own schema, roles and permissions, approvals, a shared inbox for agents and people, and managed embeddings. Nothing to operate. [See plans →](https://kvendra.com/pricing)
