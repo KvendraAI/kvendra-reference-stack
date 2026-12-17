@@ -25,6 +25,8 @@
 
 kvendra-reference-stack runs [kvendra-platform](https://github.com/KvendraAI/kvendra-platform) — the open, single-tenant Kvendra knowledge base engine — with everything it needs on one machine: PostgreSQL with pgvector, a local Ollama for embeddings, and a backup sidecar. No account and no API key needed. Your coding agent connects to it over MCP.
 
+> **Working as a team?** [Hosted Kvendra](https://kvendra.com) is the multi-tenant version: workspaces with their own schema, roles and permissions, approvals, a shared inbox for agents and people, and managed embeddings. Nothing to operate. [See plans →](https://kvendra.com/pricing)
+
 ## Capabilities
 
 | Capability | What it gives you |
@@ -82,7 +84,7 @@ It clones `kvendra-platform`, builds the image with its multi-stage Dockerfile a
 
 - **`kvendra-cli`** runs on your host. It keeps credentials in a local vault unlocked by a master password; putting it in a container with that password in an environment variable would defeat its purpose. Install it from [its releases](https://github.com/KvendraAI/kvendra-cli/releases).
 - **Your agent** (Claude Code or another MCP client) runs on your host and connects to `localhost:7777/mcp`.
-- **Multi-tenancy, roles, identity providers and managed embeddings** are part of hosted Kvendra — [kvendra.com](https://kvendra.com).
+- **Multi-tenancy, workspaces, roles, approvals and managed embeddings** are part of [hosted Kvendra](https://kvendra.com), the multi-tenant version. [See plans →](https://kvendra.com/pricing)
 
 ## Hardware
 
