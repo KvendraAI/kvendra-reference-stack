@@ -59,6 +59,8 @@ cp .env.example .env
 
 The first run downloads the embeddings model (about 700 MB).
 
+On a shared network: the engine port is published on all interfaces by default. Set `PLATFORM_HOST_PORT=127.0.0.1:7777` and your own `POSTGRES_PASSWORD` in `.env` before the first start. PostgreSQL is not published to the host.
+
 ## Connect your agent
 
 ```bash
